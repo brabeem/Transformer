@@ -4,49 +4,6 @@ A clean, from-scratch implementation of the Transformer architecture from ["Atte
 
 Built as a self-directed study to gain deep understanding of attention mechanisms, positional encoding, and the encoder-decoder framework — serving as a prerequisite for research on video moment retrieval and cross-modal fusion.
 
-## Architecture
-
-```
-Input Embedding + Positional Encoding
-            │
-    ┌───────▼───────┐
-    │   Encoder (Nx) │
-    │  ┌───────────┐ │
-    │  │ Multi-Head │ │
-    │  │ Self-Attn  │ │
-    │  ├───────────┤ │
-    │  │ Add & Norm │ │
-    │  ├───────────┤ │
-    │  │ Feed Fwd   │ │
-    │  ├───────────┤ │
-    │  │ Add & Norm │ │
-    │  └───────────┘ │
-    └───────┬───────┘
-            │
-    ┌───────▼───────┐
-    │   Decoder (Nx) │
-    │  ┌───────────┐ │
-    │  │ Masked MH  │ │
-    │  │ Self-Attn  │ │
-    │  ├───────────┤ │
-    │  │ Add & Norm │ │
-    │  ├───────────┤ │
-    │  │ Multi-Head │ │
-    │  │ Cross-Attn │ │
-    │  ├───────────┤ │
-    │  │ Add & Norm │ │
-    │  ├───────────┤ │
-    │  │ Feed Fwd   │ │
-    │  ├───────────┤ │
-    │  │ Add & Norm │ │
-    │  └───────────┘ │
-    └───────┬───────┘
-            │
-     Linear + Softmax
-            │
-         Output
-```
-
 ## Project Structure
 
 ```
